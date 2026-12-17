@@ -1,0 +1,6 @@
+{
+  "name": "Experiment 2: 4-Bit R-2R & Weighted Resistor DAC Lab",
+  "description": "Experiment 2 interactive lab for 4-bit R-2R Ladder and Binary-Weighted Resistor DACs using IC 741, with 0.1 kOhm resistor steppers, live schematic, staircase curve, and 16-row truth table.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
